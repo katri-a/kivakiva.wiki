@@ -5,6 +5,7 @@ Ihanaa ohjelmointisuunnittelua! Ihanaa ohjelmointisuunnittelua!
 
 * Ihanaa ohjelmointisuunnittelua!
  * Ihanaa ohjelmointisuunnittelua!
+
 | eka | toka | kolmas | neljäs |
 |:--:|:--:|:--:|:--:|
 |a|b|c|d|
