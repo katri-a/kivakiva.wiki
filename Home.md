@@ -5,3 +5,5 @@ Ihanaa ohjelmointisuunnittelua! Ihanaa ohjelmointisuunnittelua!
 
 * Ihanaa ohjelmointisuunnittelua!
  * Ihanaa ohjelmointisuunnittelua!
+
+[Tästä toiselle sivulle](tokasivu)
